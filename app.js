@@ -1,22 +1,36 @@
 (() => {
   const data = window.CASE_DATA;
+  if (!data || !Array.isArray(data.doors)) {
+    console.error('AKTE KKF: Die Falldaten konnten nicht geladen werden.');
+    return;
+  }
+
   const preview = new URLSearchParams(location.search).get('preview') === '1';
-  const storageKey = 'akte24-progress-v2';
+  const storageKey = 'akte24-progress-v3';
   let progress = {};
   try { progress = JSON.parse(localStorage.getItem(storageKey) || '{}'); } catch (_) { progress = {}; }
+
   let activeDoor = null;
   const doorsEl = document.getElementById('doors');
   const modal = document.getElementById('door-modal');
+  const modalCard = modal.querySelector('.modal-card');
   const answerInput = document.getElementById('puzzle-answer');
   const feedback = document.getElementById('puzzle-feedback');
   const letterReveal = document.getElementById('letter-reveal');
+  const investigationReveal = document.getElementById('investigation-reveal');
   const letterBoard = document.getElementById('letter-board');
 
   const positions = [];
   [24, 42, 60, 78].forEach(y => [21, 33, 45, 57, 69, 81].forEach(x => positions.push({x,y})));
-  const normalize = value => String(value ?? '').toLocaleLowerCase('de-DE').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
-  const isUnlocked = day => preview || (new Date().getFullYear() > 2026 || (new Date().getFullYear() === 2026 && new Date().getMonth() === 11 && new Date().getDate() >= day));
-  const save = () => { try { localStorage.setItem(storageKey, JSON.stringify(progress)); } catch (_) {} };
+  const normalize = value => String(value ?? '').toLocaleLowerCase('de-DE')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+  const isUnlocked = day => preview || (
+    new Date().getFullYear() > 2026 ||
+    (new Date().getFullYear() === 2026 && new Date().getMonth() === 11 && new Date().getDate() >= day)
+  );
+  const save = () => {
+    try { localStorage.setItem(storageKey, JSON.stringify(progress)); } catch (_) {}
+  };
 
   function renderLetters() {
     letterBoard.innerHTML = '';
@@ -50,21 +64,44 @@
     renderLetters();
   }
 
+  function showReveal(item) {
+    investigationReveal.hidden = !item.reveal;
+    document.getElementById('modal-reveal-text').innerHTML = item.reveal || '';
+    letterReveal.hidden = false;
+    document.getElementById('revealed-letter').textContent = item.letter;
+  }
+
   function openDoor(item) {
     activeDoor = item;
-    document.getElementById('modal-day').textContent = `BEWEISSTÜCK ${String(item.day).padStart(2,'0')} · ${String(item.day).padStart(2,'0')}. DEZEMBER`;
+    document.getElementById('modal-day').textContent =
+      `BEWEISSTÜCK ${String(item.day).padStart(2,'0')} · ${String(item.day).padStart(2,'0')}. DEZEMBER`;
     document.getElementById('modal-title').textContent = item.title;
-    document.getElementById('modal-story').innerHTML = item.story;
-    document.getElementById('modal-puzzle').textContent = item.puzzle;
+    document.getElementById('modal-story').innerHTML = item.story || '';
+    document.getElementById('modal-puzzle').innerHTML = item.puzzle || '';
+    const meta = [item.type, item.difficulty].filter(Boolean).join(' · ');
+    document.getElementById('puzzle-meta').textContent = meta;
     answerInput.value = '';
-    feedback.textContent = '';
-    feedback.className = 'feedback';
-    letterReveal.hidden = !progress[item.day];
-    document.getElementById('revealed-letter').textContent = item.letter;
+    answerInput.disabled = !!progress[item.day];
+    feedback.textContent = progress[item.day]
+      ? 'Dieses Beweisstück wurde bereits ausgewertet.'
+      : '';
+    feedback.className = 'feedback' + (progress[item.day] ? ' success' : '');
+    investigationReveal.hidden = true;
+    letterReveal.hidden = true;
+
+    if (progress[item.day]) {
+      showReveal(item);
+    }
+
     modal.classList.add('open');
     modal.setAttribute('aria-hidden','false');
     document.body.style.overflow = 'hidden';
-    if (!progress[item.day]) setTimeout(() => answerInput.focus(), 80);
+
+    // Immer am oberen Rand starten. Das Popup selbst und sein Inhalt können scrollen.
+    modal.scrollTop = 0;
+    if (modalCard) modalCard.scrollTop = 0;
+    // Kein automatischer Fokus auf das Antwortfeld: Mobile Browser würden sonst
+    // häufig zum unteren Teil des Popups springen.
   }
 
   function closeModal() {
@@ -75,18 +112,21 @@
   }
 
   document.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closeModal));
-  document.addEventListener('keydown', event => { if (event.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
 
   document.getElementById('puzzle-form').addEventListener('submit', event => {
     event.preventDefault();
-    if (!activeDoor) return;
+    if (!activeDoor || progress[activeDoor.day]) return;
+
     if (normalize(answerInput.value) === normalize(activeDoor.answer)) {
       progress[activeDoor.day] = true;
       save();
       feedback.textContent = 'Richtig kombiniert. Ein weiteres Puzzleteil ist gesichert.';
       feedback.className = 'feedback success';
-      letterReveal.hidden = false;
-      document.getElementById('revealed-letter').textContent = activeDoor.letter;
+      answerInput.disabled = true;
+      showReveal(activeDoor);
       renderDoors();
     } else {
       feedback.textContent = 'Das passt noch nicht zur Akte. Prüfe die Angaben und versuche es erneut.';

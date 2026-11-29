@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#14231d">
   <meta name="description" content="AKTE 24 – Wo ist der Chef? Ein rätselhafter Büro-Krimi im Advent.">
-  <title>AKTE 24 – Wo ist der Chef?</title>
+  <title>AKTE KKF – Wo ist der Chef?</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,8 +14,8 @@
 <body>
   <div class="grain" aria-hidden="true"></div>
   <header class="topbar">
-    <a class="brand" href="#start">AKTE <b>24</b></a>
-    <div class="case-status"><i></i> SONDERKOMMISSION · DEZEMBER 2026</div>
+    <a class="brand" href="#start">AKTE <b>KKF</b></a>
+    <div class="case-status"><i></i> Kriminalkommission Fehlende Führungskraft · DEZEMBER 2026</div>
   </header>
 
   <main id="start">
@@ -25,19 +25,19 @@
       <div class="hero-copy">
         <div class="eyebrow">VERTRAULICHE ERMITTLUNGSAKTE · 01.12.2026</div>
         <h1>Wo ist<br><em>der Chef?</em></h1>
-        <p class="hero-sub">Ein verschwundener Vorgesetzter. Fünf Kaffee-Enthusiasten. Und erstaunlich viele Menschen, die plötzlich in seinem Namen entscheiden.</p>
+        <p class="hero-sub">Ein verschwundener Vorgesetzter. Fünfzehn Verdächtige. Und erstaunlich viele Hinweise.</p>
         <a class="button button-gold" href="#kalender">ERMITTLUNG AUFNEHMEN <span>↓</span></a>
       </div>
-      <div class="stamp">GEHEIM<br><small>AKTE 24-12</small></div>
+      <div class="stamp">GEHEIM<br><small>AKTE KKF: 24-12</small></div>
     </section>
 
     <section class="briefing paper">
       <div class="paper-pin"></div>
       <div class="eyebrow">ERMITTLUNGSAUFTRAG</div>
-      <h2>Eine Person wird vermisst. Die E-Mails werden mehr.</h2>
-      <p>Am 1. Dezember bleibt der Chef seinem Arbeitsplatz fern. Sein Kalender ist gefüllt, sein Schreibtisch unberührt – und trotzdem trudeln Nachrichten in seinem Namen ein. Manche bedanken sich überhaupt nicht. Andere bedanken sich so oft, dass es langsam verdächtig wird.</p>
-      <p>Du wurdest als unabhängige Ermittlungsperson beauftragt. Öffne täglich ein Türchen, untersuche die Beweisstücke und sammle die 24 Buchstaben. Vielleicht findest du heraus, wer hier eigentlich wen an der Nase herumführt.</p>
-      <div class="signature">— Ermittlungsleitung <span>„Kaffee als Tatmotiv nicht auszuschließen.“</span></div>
+      <h2>Jonas K wird vermisst. Jeder aus der KKF ist verdächtig.</h2>
+      <p>Am 1. Dezember ist der Chef der KKF seinem Arbeitsplatz ferngeblieben. Sein Kalender ist mit Terminen gefüllt, seine Bürotür ist verschlossen. Innen sieht es aus wie immer, eine halbvolle Tasse mit kaltem Kaffee steht auf seinem Schreibtisch, ein Paar Sportschuhe liegen in der Ecke des Raumes.</p>
+      <p>Du wurdest als unabhängige Ermittlungsperson vom Abteilungsleiter persönlich beauftragt diesen Fall zu lösen, bevor der Behördenleiter von den Problemen in der KKF erfährt. Öffne täglich ein Türchen, untersuche die Beweisstücke und sammle die 24 Buchstaben. Hoffentlich findest du heraus, was mit dem Chef passiert ist und welches Teammitglied nicht ganz so unschuldig ist, wie es aussieht.</p>
+      <div class="signature">—  Abteilungsleiter A3<span>„Was hat der kalte Kaffee zu bedeuten?“</span></div>
     </section>
 
     <section class="calendar-section" id="kalender">
@@ -50,7 +50,7 @@
         <div class="building-photo" id="building-photo">
           <div id="doors" class="doors" aria-label="Adventskalendertürchen"></div>
         </div>
-        <div class="building-footer"><span>AKTE 24</span><span>BETRETEN AUF EIGENE GEFAHR</span></div>
+        <div class="building-footer"><span>AKTE KKF</span><span>BETRETEN AUF EIGENE GEFAHR</span></div>
       </div>
       <div class="calendar-legend"><span><i class="key-open"></i> Freigeschaltet</span><span><i class="key-locked"></i> Verschlossen</span><span><i class="key-done"></i> Ermittelt</span><span class="progress-label" id="progress-label">0 / 24 Hinweise gelöst</span></div>
     </section>
@@ -77,7 +77,7 @@
     </section>
   </main>
 
-  <footer><span>AKTE 24 · SONDERKOMMISSION</span><span>ALLE ANGABEN OHNE GEWÄHR. AUSSER DENEN, DIE WICHTIG SIND.</span></footer>
+  <footer><span>AKTE KKF · SONDERKOMMISSION</span><span>ALLE ANGABEN OHNE GEWÄHR. AUSSER DENEN, DIE WICHTIG SIND.</span></footer>
 
   <div class="modal" id="door-modal" aria-hidden="true">
     <div class="modal-backdrop" data-close></div>
@@ -86,14 +86,22 @@
       <div class="eyebrow" id="modal-day">BEWEISSTÜCK 01 · 01. DEZEMBER</div>
       <h2 id="modal-title">Die erste Spur</h2>
       <div id="modal-story" class="modal-story"></div>
-      <div class="evidence-box"><div class="eyebrow">RÄTSEL / AUSWERTUNG</div><p id="modal-puzzle"></p></div>
+      <div class="puzzle-section">
+        <div class="eyebrow">RÄTSEL / AUSWERTUNG</div>
+        <div class="puzzle-meta" id="puzzle-meta"></div>
+        <div id="modal-puzzle" class="modal-puzzle"></div>
+      </div>
       <form id="puzzle-form">
         <label for="puzzle-answer">DEINE LÖSUNG</label>
         <input id="puzzle-answer" type="text" autocomplete="off" placeholder="Lösung eingeben …" required>
         <button class="button button-gold" type="submit">AUSWERTEN <span>→</span></button>
       </form>
       <div id="puzzle-feedback" class="feedback" aria-live="polite"></div>
-      <div id="letter-reveal" class="letter-reveal" hidden><span>BEWEISBUCHSTABE</span><strong id="revealed-letter">K</strong><p>Notiere dir diesen Buchstaben. Er wird am 24. Dezember gebraucht.</p></div>
+      <section id="investigation-reveal" class="investigation-reveal" hidden>
+        <div class="eyebrow">NEUER ERMITTLUNGSSTAND</div>
+        <div id="modal-reveal-text"></div>
+      </section>
+      <div id="letter-reveal" class="letter-reveal" hidden><span>BEWEISBUCHSTABE</span><strong id="revealed-letter">K</strong><p>Notiere dir diesen Buchstaben. Er wird am 24. Dezember benötigt.</p></div>
     </article>
   </div>
   <script src="content.js"></script>
