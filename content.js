@@ -103,7 +103,7 @@ window.CASE_DATA = {
     {
       "day": 9,
       "title": "Wer war wann im Büro?",
-      "story": "Nun werden die Anwesenheiten rekonstruiert. Mehrere Personen waren zur fraglichen Zeit im Büro unterwegs. Eine davon könnte eine wichtige Beobachtung gemacht haben.",
+      "story": "Nun versucht die Erkittlungsleitung die Anwesenheiten rekonstruiert. Mehrere Personen waren zur fraglichen Zeit im Büro unterwegs. Eine davon könnte eine wichtige Beobachtung gemacht haben.",
       "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Vier Personen – André, Franzi, Kai und Hanna – wurden jeweils genau einmal an vier Orten gesehen: Druckerraum, Küche, Besprechungsraum und Flur. Die Zeiten waren 09:00, 09:15, 09:30 und 09:45 Uhr.</p><p>Hinweise:<br/>1. Hanna war direkt nach der Person im Druckerraum im Gebäude unterwegs.<br/>2. Kai war um 09:45 Uhr im Flur.<br/>3. André war weder in der Küche noch um 09:15 Uhr unterwegs.<br/>4. Franzi war 15 Minuten vor Kai an ihrem Ort.<br/>5. Im Besprechungsraum war die Person um 09:30 Uhr.</p></div>Wer war um 09:00 Uhr im Druckerraum? Antworte mit dem Vornamen, kleingeschrieben.",
       "answer": "andre",
       "letter": "E",
@@ -127,8 +127,8 @@ window.CASE_DATA = {
     {
       "day": 11,
       "title": "Das Schild an der Kellertür",
-      "story": "Ein Hausmeisterhinweis lenkt die Ermittlungen in einen anderen Gebäudeteil. An einer Tür hängt ein Schild: „Geschlossen wegen Umbauarbeiten“. Dahinter liegt der Sportraum, der normalerweise genutzt wird. Seit einigen Tagen soll von dort gelegentlich etwas zu hören sein – dumpfe Geräusche, als würde jemand trainieren.",
-      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Ein Foto des Schildes „Geschlossen wegen Umbauarbeiten“ wird mit dem Hausmeisterprotokoll abgeglichen.</p><p>Auf dem Foto sind zu erkennen: eine Schneeschaufel, ein Kalenderblatt mit „30.11.“, ein frisch gefüllter Wasserkasten und ein Trainingshandschuh.</p><p>Das Protokoll sagt: Die offizielle Umbauarbeiten begannen erst am 4. Dezember. Die Schneeschaufel wurde am 2. Dezember ins Lager gebracht. Der Wasserkasten wurde am 30. November geliefert. Der Trainingshandschuh gehört nicht zum Hausmeisterbestand.</p></div>Welcher Gegenstand auf dem Foto ist der stärkste Hinweis darauf, dass dort jemand Sport macht und kein Umbau stattfindet? Antworte im Singular.",
+      "story": "Ein Hinweis von der Pforte lenkt die Ermittlungen in einen anderen Gebäudeteil. An einer Tür hängt ein Schild: „Geschlossen wegen Umbauarbeiten“. Dahinter liegt der Sportraum, der normalerweise genutzt wird. Seit einigen Tagen soll von dort gelegentlich etwas zu hören sein – dumpfe Geräusche, als würde jemand trainieren.",
+      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Ein Foto des Schildes „Geschlossen wegen Umbauarbeiten“ wird mit dem Protokoll von ZA abgeglichen.</p><p>Auf dem Foto sind zu erkennen: eine Schneeschaufel, ein Kalenderblatt mit „30.11.“, ein frisch gefüllter Wasserkasten und ein Trainingshandschuh.</p><p>Das Protokoll sagt: Die offizielle Umbauarbeiten begannen erst am 4. Dezember. Die Schneeschaufel wurde am 2. Dezember ins Lager gebracht. Der Wasserkasten wurde am 30. November geliefert. Der Trainingshandschuh gehört nicht zum Hausmeisterbestand.</p></div>Welcher Gegenstand auf dem Foto ist der stärkste Hinweis darauf, dass dort jemand Sport macht und kein Umbau stattfindet? Antworte im Singular.",
       "answer": "trainingshandschuh",
       "letter": "B",
       "hint": "Suche nicht nach dem Gegenstand mit einem Datum, sondern nach etwas, das in keinem Bau- oder Hausmeisterbestand auftaucht.",
