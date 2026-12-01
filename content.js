@@ -19,7 +19,7 @@ window.CASE_DATA = {
     {
       "day": 2,
       "title": "Vier Sichtungen, drei Wege",
-      "story": "Die Ermittlungsleitung beginnt mit den letzten Begegnungen und befragt die KKF zusammen. Das Team lobt den Chef in höchsten Tönen, alle sind sichtbar bedrückt, dass er vermisst wird. Niemand berichtet von einer offenen Feindschaft. Alle möchten gerne dazu beitragen ihn wieder zu finden und versuchen seine Schritte am 30.11. zu rekonstruieren.",
+      "story": "Die Ermittlungsleitung beginnt mit den letzten Begegnungen vom Chef und befragt die KKF - in Teilen. Kai ist nicht auffindbar und Franzi beruft sich, nach einer Unschuldsbeteuerung, auf ihr Recht zu schweigen. Verdächtig oder Zufall? Der Rest des Teams lobt den Chef in höchsten Tönen und alle sind sichtbar bedrückt, dass er vermisst wird. Das Team möchten gerne dazu beitragen ihn wieder zu finden und versuchen seine Schritte am 30.11. zu rekonstruieren.",
       "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Während der Vernehmung melden sich vier angebliche Augenzeugen. Alle sind sich sicher, den Chef nachmittags am 30. November gesehen zu haben. Die Ermittlungsleitung prüft, ob die Zeitangaben überhaupt zu den Wegen im Gebäude passen.</p><ul><li><strong>Maike:</strong> „Um 16:37 Uhr verließ Jonas den Mattenraum in Sportkleidung.“</li><li><strong>Lara:</strong> „Um 16:39 Uhr habe ich ihn unten bei der Pforte im B1 gesehen.“</li><li><strong>Jannis:</strong> „Um 16:42 Uhr kam er zurück in sein Büro.“</li><li><strong>Kathi:</strong> „Um 16:50 Uhr habe ich ihn bei den Umkleiden im Kellder angetroffen.“</li></ul><p>Für diese Prüfung gilt: Die Aussagen beziehen sich auf dieselbe Person und dieselbe durchgehende Wegstrecke. </p></div><p><strong>Aufgabe:</strong> Genau eine der vier Aussagen ist mit den Mindestgehzeiten unvereinbar. Welche Aussage muss aus der Zeugenliste gestrichen werden? Gib nur den Buchstaben A, B, C oder D in Kleinbuchstaben ein.</p><p>Tipp: Prüfe jeweils den Zeitabstand zwischen zwei aufeinanderfolgenden Orten. Eine Strecke von vier Minuten lässt sich nicht in zwei Minuten zurücklegen – auch nicht mit sehr dringendem Termindruck.</p>",
       "answer": "b",
       "letter": "A",
@@ -36,14 +36,14 @@ window.CASE_DATA = {
       "answer": "27.11",
       "letter": "F",
       "hint": "Der letzte reguläre Teamtermin der Vorwoche war Freitag. Der Kalendereintrag wurde am selben Tag angelegt.",
-      "reveal": "Der Kalendereintrag entstand am 27. November. Er ist auffällig, aber noch kein Beweis für eine geplante Begegnung. Die Ermittlungsleitung nimmt den Eintrag in die Zeitleiste auf und fragt beim Team nach, wer von dem Termin wusste.",
+      "reveal": "Der Kalendereintrag entstand am 27. November. Er ist auffällig, aber noch kein Beweis für eine geplante Begegnung. Die Ermittlungsleitung nimmt den Eintrag in die Zeitleiste auf und macht sich eine Notiz, wer von dem Termin wusste.",
       "difficulty": "Mittel",
       "type": "Ermittlungsrätsel"
     },
     {
       "day": 4,
       "title": "Die Danksagungs-Forensik",
-      "story": "Die Ermittlungsleitung lernt die Geflogenheiten vom Vermissten besser kennen. Er ist bekannt für seine Danksagungen. Dann tauchen die ersten E-Mails auf, die angeblich vom Chef stammen – und sie widersprechen einander.",
+      "story": "Die Ermittlungsleitung lernt die Geflogenheiten des Vermissten besser kennen. Intern ist er bekannt für seine Danksagungen. Dann tauchen die ersten E-Mails auf, die angeblich vom Chef stammen – und sie widersprechen einander.",
       "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Die erste E-Mail im Namen des verschwundenen Chefs ist aufgetaucht. Seitdem sind zwei weitere Nachrichten eingegangen. Inhaltlich widersprechen sie sich. Die Ermittlungsleitung vergleicht deshalb zunächst nur die Gruß- und Dankesformeln.</p><p><strong>Auszug aus drei Nachrichten:</strong></p><div class=\"evidence-box\"><p><strong>Nachricht A · 08:14 Uhr</strong><br>„Die Zuständigkeiten werden ab sofort angepasst. Umsetzung bitte bis Freitag.“<br></p><p><strong>Nachricht B · 08:26 Uhr</strong><br>„Könnt ihr euch das bitte ansehen? Danke dafür.“<br></p><p><strong>Nachricht C · 08:41 Uhr</strong><br>„Vielen Dank vorab! Danke für eure Unterstützung. Ich bedanke mich schon jetzt ganz herzlich. Danke dafür!“<br></p></div><p>Aus früheren echten Nachrichten des Chefs kennt die Ermittlungsleitung eine typische, unaufgeregte Dankesformel: „Danke dafür.“ Das allein ist kein forensischer Beweis, aber ein brauchbarer erster Filter.</p></div><p><strong>Aufgabe:</strong> Eine Nachricht passt zum Schreibstyle des Chefs. Die beiden anderen sind auffällig.</p><p>Gib die Kennbuchstaben der beiden auffälligen Nachrichten in alphabetischer Reihenfolge ein, ohne Leerzeichen, kleingeschrieben.</p>",
       "answer": "ac",
       "letter": "F",
@@ -100,42 +100,43 @@ window.CASE_DATA = {
   "type": "Geheimschrift",
   "reveal": "Die Nachricht lautet KAFFEE. Ein ziemlich eindeutiger Hinweis auf das Getränk, das im Büro offenbar eine größere Rolle spielt, als es zunächst den Anschein hatte. Die Ermittlungsleitung nimmt den Zettel zu den übrigen Beweismitteln – noch ist aber unklar, wer diese Botschaft zugespielt hat."
 },
-    {
-      "day": 9,
-      "title": "Wer war wann im Büro?",
-      "story": "Nun versucht die Erkittlungsleitung die Anwesenheiten rekonstruiert. Mehrere Personen waren zur fraglichen Zeit im Büro unterwegs. Eine davon könnte eine wichtige Beobachtung gemacht haben.",
-      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Vier Personen – André, Franzi, Kai und Hanna – wurden jeweils genau einmal an vier Orten gesehen: Druckerraum, Küche, Besprechungsraum und Flur. Die Zeiten waren 09:00, 09:15, 09:30 und 09:45 Uhr.</p><p>Hinweise:<br/>1. Hanna war direkt nach der Person im Druckerraum im Gebäude unterwegs.<br/>2. Kai war um 09:45 Uhr im Flur.<br/>3. André war weder in der Küche noch um 09:15 Uhr unterwegs.<br/>4. Franzi war 15 Minuten vor Kai an ihrem Ort.<br/>5. Im Besprechungsraum war die Person um 09:30 Uhr.</p></div>Wer war um 09:00 Uhr im Druckerraum? Antworte mit dem Vornamen, kleingeschrieben.",
-      "answer": "andre",
-      "letter": "E",
-      "hint": "Kai ist um 09:45 Uhr im Flur. Franzi war 15 Minuten früher. André kann nicht um 09:00 Uhr dort gewesen sein.",
-      "difficulty": "Knifflig",
-      "type": "Logikrätsel",
-      "reveal": "Die Anwesenheitsliste bringt André, Franzi, Kai und Hanna in eine nachvollziehbare Reihenfolge. André war zur gesuchten Zeit im Druckerraum. Er erklärt, dort nur kurz etwas ausgedruckt zu haben. Das könnte ein eigenes Motiv für eine gefälschte Freigabe sein, erklärt aber nicht das Verschwinden."
-    },
-    {
-      "day": 10,
-      "title": "Die Freigabe",
-      "story": "Eine angebliche Freigabe betrifft ein Projekt im Büro. Die Dateiversionen passen nicht sauber zur behaupteten Entscheidung. Die Ermittlungsleitung hält fest: Jemand nutzt die Abwesenheit des Chefs, um Dinge in Bewegung zu setzen. Ob diese Person auch etwas mit seinem Verschwinden zu tun hat, bleibt offen.",
-      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Im Projektordner liegen drei Dateiversionen. Die Metadaten:</p><p><b>Projektplan_final.pdf</b> – erstellt 02.12., geändert 04.12.<br/><b>Projektplan_final2.pdf</b> – erstellt 03.12., geändert 03.12.<br/><b>Projektplan_ENTWURF.pdf</b> – erstellt 01.12., geändert 02.12.</p><p>Die Freigabe muss nach dem Entwurf entstanden sein. Die Freigabe wurde am 03.12. um 14:00 Uhr versandt. Eine Datei, die erst am 04.12. geändert wurde, kann nicht die Grundlage dieser Freigabe gewesen sein.</p></div>Welche Datei kann wegen ihres Änderungsdatums sicher nicht die Grundlage der Freigabe gewesen sein? Antworte mit dem letzten Wort des Dateinamens ohne Dateiendung.",
-      "answer": "final",
-      "letter": "I",
-      "hint": "Die Freigabe ging am 03.12. raus. Welche Datei wurde erst danach geändert?",
-      "difficulty": "Mittel",
-      "type": "Metadatenprüfung",
-      "reveal": "Die Datei „Projektplan_final.pdf“ wurde erst nach der angeblichen Freigabe geändert. Sie kann also nicht die Grundlage gewesen sein. Die Ermittlungsleitung vermutet eine eigenständige Manipulation im Projektordner und trennt diese Spur ausdrücklich von der Vermisstensuche."
-    },
-    {
-      "day": 11,
-      "title": "Das Schild an der Kellertür",
-      "story": "Ein Hinweis von der Pforte lenkt die Ermittlungen in einen anderen Gebäudeteil. An einer Tür hängt ein Schild: „Geschlossen wegen Umbauarbeiten“. Dahinter liegt der Sportraum, der normalerweise genutzt wird. Seit einigen Tagen soll von dort gelegentlich etwas zu hören sein – dumpfe Geräusche, als würde jemand trainieren.",
-      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Ein Foto des Schildes „Geschlossen wegen Umbauarbeiten“ wird mit dem Protokoll von ZA abgeglichen.</p><p>Auf dem Foto sind zu erkennen: eine Schneeschaufel, ein Kalenderblatt mit „30.11.“, ein frisch gefüllter Wasserkasten und ein Trainingshandschuh.</p><p>Das Protokoll sagt: Die offizielle Umbauarbeiten begannen erst am 4. Dezember. Die Schneeschaufel wurde am 2. Dezember ins Lager gebracht. Der Wasserkasten wurde am 30. November geliefert. Der Trainingshandschuh gehört nicht zum Hausmeisterbestand.</p></div>Welcher Gegenstand auf dem Foto ist der stärkste Hinweis darauf, dass dort jemand Sport macht und kein Umbau stattfindet? Antworte im Singular.",
-      "answer": "trainingshandschuh",
-      "letter": "B",
-      "hint": "Suche nicht nach dem Gegenstand mit einem Datum, sondern nach etwas, das in keinem Bau- oder Hausmeisterbestand auftaucht.",
-      "difficulty": "Mittel",
-      "type": "Bild-/Inventarforensik",
-      "reveal": "Der Trainingshandschuh gehört nicht zum Hausmeisterbestand. Die Geräusche aus dem Sportraum sind damit nicht länger nur ein Gerücht. Die Ermittlungsleitung lässt den Raum weiter beobachten, ohne die Tür voreilig zu öffnen."
-    },
+
+{
+  "day": 9,
+  "title": "Eine Adresse für die Befragung",
+  "story": "Die Ermittlungsleitung prüft inzwischen auch das private Umfeld des verschwundenen Chefs. Könnte seine neue Ehefrau etwas mit seinem Verschwinden zu tun haben oder gar sein Vermögen erschleichen wollen? Oder hat sie vielleicht wichtige Beobachtungen gemacht? Bevor eine Befragung angesetzt werden kann, muss zunächst ihre Anschrift ermittelt werden. In den Unterlagen findet sich ein unvollständiger Adresshinweis.",
+  "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel: Notiz aus der Ermittlungsakte</strong></p><p>Die Anschrift der Ehefrau ist nur teilweise bekannt. Die Hausnummer fehlt. Ein Kollege hat folgende Hinweise aus älteren Unterlagen zusammengestellt:</p><ul><li>Die Hausnummer liegt zwischen 40 und 45.</li><li>Sie ist eine ungerade Zahl.</li><li>Die Quersumme der Hausnummer beträgt 7.</li></ul><p><i>Randnotiz: „Die Adresse sollte sich damit eindeutig bestimmen lassen.“</i></p></div>Welche Hausnummer hat das Wohnhaus der Ehefrau? Gib die Zahl ein.",
+  "answer": "43",
+  "letter": "E",
+  "hint": "Zwischen 40 und 45 gibt es nur zwei ungerade Zahlen. Prüfe bei welcher davon die Ziffernsumme 7 ergibt.",
+  "difficulty": "Leicht–mittel",
+  "type": "Ermittlungsakte und Zahlenrätsel",
+  "reveal": "Die Hausnummer lautet 43. Die Ermittlungsleitung kann nun eine Befragung der Ehefrau vorbereiten. Ob sie etwas mit dem Verschwinden zu tun hat oder lediglich eine wichtige Zeugin ist, bleibt vorerst offen. Die private Spur wird damit offiziell Teil der Ermittlungen."
+},
+{
+  "day": 10,
+  "title": "Die letzte digitale Spur",
+  "story": "Die Ehefrau bestätigt, dass sie regelmäßig WhatsApp-Nachrichten von ihrem Mann erhält. Die Ermittlungsleitung erinnert sich daran, das Handy des Chefs am 1. Dezember auf seinem Schreibtisch gesehen zu haben. Inzwischen ist es verschwunden. Wo befindet sich das Gerät? Wer hat Zugriff darauf? Die Ermittlungsleitung lässt zunächst die Unterlagen zur IT-Sicherheit prüfen. Vielleicht findet sich dort ein Hinweis auf die letzte bekannte Gerätekennung.",
+  "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel: Auszug aus einer alten IT-Notiz</strong></p><p>Auf einem Zettel im Büro des Chefs steht eine vierstellige Zahlenkombination. Daneben finden sich folgende Hinweise:</p><ul><li>Die erste Ziffer ist doppelt so groß wie die letzte.</li><li>Die zweite Ziffer ist um 2 größer als die vierte.</li><li>Die dritte Ziffer ist die Hälfte der vierten.</li><li>Die Summe aller vier Ziffern beträgt 16.</li></ul><p><i>Randnotiz: „Die kleinste Ziffer steht nicht am Anfang!“</i></p></div>Welche vierstellige Zahlenkombination ergibt sich aus den Hinweisen? Gib die Ziffern direkt hintereinander ein.",
+  "answer": "6244",
+  "letter": "I",
+  "hint": "Stelle für jede Ziffer eine Beziehung zu einer anderen Ziffer her. Besonders hilfreich ist die Information zur dritten und vierten Ziffer.",
+  "difficulty": "Knifflig",
+  "type": "Zahlen- und Kombinationsrätsel",
+  "reveal": "Die Ermittlungsleitung kann aus den Hinweisen die Zahlenkombination 6244 rekonstruieren. Ob es sich tatsächlich um den Gerätecode handelt, lässt sich anhand der Notiz allein nicht beweisen. Das Handy bleibt verschwunden. Die Ermittlungsleitung entscheidet deshalb, die Standortdaten des Geräts anzufordern, um herauszufinden, wo es sich seit dem 1. Dezember aufgehalten hat."
+},
+{
+  "day": 11,
+  "title": "Ein ungewöhnlicher Aufenthaltsort",
+  "story": "Die angeforderten Standortdaten sind endlich eingetroffen. Die Auswertung zeigt eine überraschende Auffälligkeit: Seit dem 1. Dezember hat das Handy des Chefs keinen einzigen Standortwechsel registriert. Es befand sich durchgehend am selben Ort. Die Ermittlungsleitung lässt die Koordinaten überprüfen. Vielleicht führt diese digitale Spur endlich zum verschwundenen Chef.",
+  "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel: Auszug aus der Standortdatenauswertung</strong></p><p><strong>Gerät:</strong> Mobiltelefon des Chefs</p><p><strong>Letzte bekannte Position:</strong></p><ul><li>Breitengrad: 51,208113</li><li>Längengrad: 6,756184</li></ul><p><strong>Beobachtungszeitraum:</strong> 01.12. bis 11.12.</p><p><strong>Besonderheit:</strong> Während des gesamten Zeitraums wurde ausschließlich diese eine Position aufgezeichnet. Das Gerät hat den Standort nicht verlassen.</p><p><i>Vermerk der IT-Auswertung: Die Koordinaten wurden mit dem Gebäuderegister abgeglichen. Der Standort liegt auf dem Gelände eines Gebäudes, das auch den Mitarbeitenden bekannt sein dürfte.</i></p></div>Die Koordinaten führen zu einem bestimmten Gebäude. Wie heißt das Gebäude? Trage ausschließlich die Gebäudebezeichnung in Kleinbuchstaben ein.",
+  "answer": "b1",
+  "letter": "B",
+  "hint": "Die Koordinaten sind der entscheidende Hinweis. Suche den Punkt auf einer Karte und prüfe, welches Gebäude sich genau dort befindet.",
+  "difficulty": "Mittel",
+  "type": "Geografische Spurensuche",
+  "reveal": "Die Standortdaten führen eindeutig zu Gebäude B1. Das Handy des Chefs hat sich offenbar seit dem 1. Dezember keinen Meter von diesem Standort entfernt. Immer mehr spricht dafür, dass jemand aus der KKF involviert ist."
+},
     {
       "day": 12,
       "title": "Die fünf Tassen",
