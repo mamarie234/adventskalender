@@ -220,7 +220,7 @@ window.CASE_DATA = {
   "hint": "Addiere alle sechs Positionen der Kostenaufstellung. Lass dich von Jannis' technischem Vortrag nicht ablenken.",
   "difficulty": "Leicht–mittel",
   "type": "Tabellenanalyse",
-  "reveal": "Der zweite Super-KI-Rechner würde insgesamt 4.800 Euro kosten. Die Ermittlungsleitung legt den Antrag zunächst auf einen Stapel mit der Aufschrift „Später prüfen“. Jannis ist mit dieser Entscheidung offensichtlich nicht zufrieden und beginnt bereits, eine alternative Begründung für eine noch leistungsfähigere Grafikkarte zu formulieren. Interessant ist allerdings, dass der Chef offenbar schon vor seinem Verschwinden über zusätzliche technische Ausstattung nachgedacht hatte. Die Ermittlungsleitung fragt sich, ob Jannis möglicherweise mehr über die letzten Pläne des Chefs weiß."
+  "reveal": "Der zweite Super-KI-Rechner würde insgesamt 14.800 Euro kosten. Die Ermittlungsleitung legt den Antrag zunächst auf einen Stapel mit der Aufschrift „Später prüfen“. Jannis ist mit dieser Entscheidung offensichtlich nicht zufrieden und beginnt bereits, eine alternative Begründung für eine noch leistungsfähigere Grafikkarte zu formulieren. Interessant ist allerdings, dass der Chef offenbar schon vor seinem Verschwinden über zusätzliche technische Ausstattung nachgedacht hatte. Die Ermittlungsleitung fragt sich, ob Jannis möglicherweise mehr über die letzten Pläne des Chefs weiß."
 },
 {
   "day": 19,
