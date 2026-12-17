@@ -2,7 +2,7 @@
 window.CASE_DATA = {
   "finalCode": "KAFFEEBLEIBTERHALTENOKAY",
   "finalTitle": "Fall abgeschlossen – Kaffee gerettet.",
-  "finalText": "Du hast den Fall gelöst! Als Belohnung dafür bekommst du eine Dankes-Email von Jonas. Die fünf aus der Kaffeerunde hielten den Chef im Sportraum fest, weil sie das Memo zur alten Kaffeeversorgung missverstanden hatten. Der Chef wollte die alte Maschine ersetzen – nicht Kaffee verbieten. Während er sein unfreiwilliges Trainingslager absolvierte, verschickten andere unabhängig voneinander gefälschte Nachrichten in seinem Namen. Die Ermittlungsleitung hat die Entführer anhand der Zeitlinie, der Aufgabenverteilung und der Spuren im Sportraum entlarvt. Projekt Neustart kann beginnen. Und Kathi muss anerkennen: Drei Wochen Training sind nicht zu unterschätzen, Jonas gewinnt den Bizeps-Vergleich.",
+  "finalText": "Die Ermittlungsleitung bestellt die gesamte KKF (außer Kai, niemand weiß wo er ist) vor den Sportraum und lässt die Tür öffnen. Der Chef kommt ihnen erstaunlich gut gelaunt und entspannt entgegen – nach drei Wochen unfreiwilliges Trainingslager kann er einige Veränderungen vorweisen. Die Ermittlungsleitung schließt die Akte: Die Entführerinnen und Entführer wollten die Kaffeekanne retten und hielten ausgerechnet denjenigen fest, der eine bessere Kaffeeversorgung plante. Die fünf aus der Kaffeerunde hielten den Chef im Sportraum fest, weil sie das Memo zur alten Kaffeeversorgung missverstanden hatten. Der Chef wollte die alte Maschine ersetzen – nicht Kaffee verbieten. Während er sein unfreiwilliges Trainingslager absolvierte, verschickten andere unabhängig voneinander gefälschte Nachrichten in seinem Namen. Die Ermittlungsleitung hat die Entführer anhand der Zeitlinie, der Aufgabenverteilung und der Spuren im Sportraum entlarvt. Und Kathi muss anerkennen: Drei Wochen Training sind nicht zu unterschätzen, Jonas gewinnt den Bizeps-Vergleich. Jetzt muss nur noch geklärt werden, wie man dem Chef erklärt, dass sein Verschwinden offenbar zu einigen fragwürdigen Handlungen im Team geführt hat. Herzlichen Glückwunsch!!! Du hast den Fall gelöst! Als Belohnung dafür bekommst du eine Dankes-Email von Jonas.",
   "doors": [
     {
       "day": 1,
@@ -234,65 +234,65 @@ window.CASE_DATA = {
   "type": "Nachrichtenanalyse",
   "reveal": "Sechs von insgesamt 18 Nachrichten enthielten einen ausdrücklichen Wunsch nach Freude. Das ist eine ungewöhnlich hohe Häufung für eine alltägliche Bürokorrespondenz. Die Ermittlungsleitung hält fest: Basti hat dem Chef in der letzten Zeit auffällig oft Freude gewünscht. Ob das nur seine besonders freundliche Art ist oder ob hinter der Formulierung eine versteckte Botschaft steckt, bleibt offen. War das eine Drohung? Jedenfalls gehört Basti ab sofort ebenfalls auf die Liste der Personen, die genauer überprüft werden sollten."
 },
-    {
-      "day": 20,
-      "title": "Der falsche Chef",
-      "story": "Eine weitere angebliche Sichtung wird überprüft. Die Person auf dem Foto könnte der Chef sein – oder jemand, der ihm ähnlich sieht. Die Ermittlungsleitung trennt nun sauber zwischen echten Beobachtungen, nachträglich erfundenen Nachrichten und inszenierten Hinweisen.",
-      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Vier angebliche Sichtungen wurden gemeldet. Die Kleidung passt jeweils teilweise:</p><p>A: dunkle Jacke, 1,90 m, 08:20 Uhr<br/>B: heller Mantel, 1,82 m, 12:10 Uhr<br/>C: dunkle Jacke, 1,82 m, 16:30 Uhr<br/>D: Sportjacke, 1,90 m, 18:05 Uhr</p><p>Der Chef ist 1,82 m groß und trug am fraglichen Tag einen dunklen Mantel. Der Hauszugang zeigt, dass er nach 16:42 Uhr nicht mehr hinausging. Die glaubwürdige letzte Sichtung muss vor 16:42 Uhr liegen und beide bekannten Merkmale erfüllen.</p></div>Welche Sichtung passt zu Größe, Kleidung und Zeit? Antworte mit A, B, C oder D.",
-      "answer": "c",
-      "letter": "N",
-      "hint": "Nur eine Option verbindet 1,82 m, dunkle Oberbekleidung und eine Uhrzeit vor 16:42.",
-      "difficulty": "Mittel",
-      "type": "Ausschlussverfahren",
-      "reveal": "Nur Sichtung C passt zu Größe, Kleidung und Zeit. Die anderen Meldungen enthalten mindestens einen Widerspruch. Die Ermittlungsleitung erkennt, dass manche falschen Spuren aus Verwechslungen entstanden sein könnten – und andere gezielt gelegt wurden."
-    },
-    {
-      "day": 21,
-      "title": "Die digitale Spur",
-      "story": "Die digitale Spur bringt die Ereignisse in eine Reihenfolge. Ein Terminblocker, eine Sichtung, ein gedrucktes Schild und eine E-Mail liegen nur wenige Minuten auseinander. Die Ermittlungsleitung kann nun den Ablauf am 30. November enger eingrenzen.",
-      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Vier Ereignisse sind in der Serverliste durcheinandergeraten:</p><p>• Eine Mail wurde 16:42 versandt.<br/>• Der gemeinsame Terminblocker wurde 16:00 erstellt.<br/>• Der Chef wurde zuletzt um 16:18 am Flur gesehen.<br/>• Das Schild „Geschlossen wegen Umbauarbeiten“ wurde um 16:35 gedruckt.</p><p>Die Ermittlerin möchte die Ereignisse chronologisch sortieren. Gesucht ist der Zeitpunkt des zweiten Ereignisses.</p></div>Welcher Zeitpunkt steht an zweiter Stelle? Antworte als HHMM.",
-      "answer": "1618",
-      "letter": "O",
-      "hint": "Sortiere 16:00, 16:18, 16:35 und 16:42 aufsteigend.",
-      "difficulty": "Mittel",
-      "type": "Chronologie",
-      "reveal": "Die Reihenfolge lautet 16:00, 16:18, 16:35 und 16:42 Uhr. Der Terminblocker ging der letzten Sichtung voraus; das Schild wurde kurz danach gedruckt und die E-Mail zuletzt versandt. Die Abfolge passt zu einer vorbereiteten Aktion am Nachmittag des 30. November."
-    },
-    {
-      "day": 22,
-      "title": "Umbau oder Trainingslager?",
-      "story": "Die offizielle Umbauakte wird mit dem tatsächlichen Inventar im Sportraum verglichen. Die Liste enthält Dinge, die mit Bauarbeiten nichts zu tun haben. Zusammen mit den Geräuschen und dem Trainingsplan ergibt sich ein anderes Bild: Der Raum war womöglich nicht leer – sondern wurde von jemandem genutzt.",
-      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Die angebliche Umbau-Lieferliste nennt: Farbeimer, Abdeckfolie, zwei Schraubenzieher, vier Hantelscheiben, Trainingsmatte und eine Wasserflasche. Im offiziellen Bauauftrag stehen nur Farbeimer, Abdeckfolie und Schraubenzieher.</p><p>Die Ermittlerin weiß: Genau drei Positionen stammen nicht aus dem offiziellen Bauauftrag. Sie gehören zu einer anderen Aktivität im Keller.</p></div>Welche drei Positionen gehören nicht zum Bauauftrag? Gib sie alphabetisch sortiert und durch Kommas getrennt ein.",
-      "answer": "hantelscheiben,trainingsmatte,wasserflasche",
-      "letter": "K",
-      "hint": "Vergleiche beide Listen und sortiere die drei übrigen Dinge alphabetisch.",
-      "difficulty": "Mittel",
-      "type": "Inventarvergleich",
-      "reveal": "Die drei Gegenstände sind Hantelscheiben, Trainingsmatte und Wasserflasche. Das sind keine Materialien für Umbauarbeiten. Die Ermittlungsleitung ist überzeugt, dass der Sportraum absichtlich geschlossen wurde, während sich darin jemand aufhielt."
-    },
-    {
-      "day": 23,
-      "title": "Die letzte Tür",
-      "story": "Die Ermittlungsleitung legt die Beweise zusammen: das missverstandene Kaffeememo, die fünf Personen aus der Kaffeerunde, die verteilten Aufgaben, das Schild und die Trainingsspuren. Die letzte offene Zuordnung führt direkt zur Person, die bei der Aktion noch eine Rolle hatte. Jetzt ist klar, wo gesucht werden muss.",
-      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Die Beweiskette liegt vollständig vor:</p><p>• Fünf regelmäßige Kaffeetrinker hatten am 30. November einen gemeinsamen Blocker.<br/>• Das Schild an der Kellertür wurde am selben Nachmittag gedruckt.<br/>• Im Keller befinden sich Sportgeräte; der Trainingshandschuh gehört nicht zum Hausmeisterbestand.<br/>• Die fünf Personen haben unterschiedliche Aufgaben übernommen: Kathi verwahrte den Schlüssel, Isi versandte eine Nachricht, Saskia hängte das Schild auf, Jannis holte Tassen. Alex blieb damit die letzte offene Zuordnung.<br/>• Die angebliche Kaffeeabschaffung beruhte auf einem missverstandenen Entwurf.</p></div>Wie heißt die Person, deren Aufgabe in der Aufzählung noch fehlt?",
-      "answer": "alex",
-      "letter": "A",
-      "hint": "Vier Rollen sind genannt. Die fünfte Person aus der Kaffeerunde ist gesucht.",
-      "difficulty": "Knifflig",
-      "type": "Fall-Synthese",
-      "reveal": "Alex ist die noch fehlende Person in der Aufgabenverteilung. Die fünf Kaffeetrinker hatten offenbar eine koordinierte Aktion vorbereitet. Die Ermittlungsleitung geht zum Sportraum und konfrontiert die Gruppe mit den Beweisen."
-    },
-    {
-      "day": 24,
-      "title": "Projekt Neustart",
-      "story": "Der Sportraum wird geöffnet. Der Chef kommt erstaunlich gut gelaunt heraus – und deutlich durchtrainierter als vor seinem Verschwinden. Kathi mustert kurz ihren Bizeps und die neue Konkurrenz. Der Chef erklärt, dass er nie Kaffee verbieten wollte: Er plante eine neue Maschine und eine bessere Versorgung. Während er festsaß, nutzten andere unabhängig voneinander seine Abwesenheit für eigene gefälschte Anweisungen.",
-      "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Der Ermittler öffnet die Kellertür. Der Chef kommt ihm gut gelaunt entgegen – nach drei Wochen Trainingslager. Kathi schaut kurz auf ihren Bizeps und beschließt, die Sache sportlich zu nehmen.</p><p>Der Chef erklärt: Er wollte die alte Kaffeemaschine und den bisherigen Liefervertrag ersetzen, nicht Kaffee verbieten. „Projekt Neustart“ sollte außerdem Ausstattung, Zuständigkeiten und Zusammenarbeit verbessern. Während er im Keller trainierte, nutzten mehrere Personen unabhängig voneinander seine Abwesenheit, um eigene Anweisungen in seinem Namen zu verschicken.</p><p>Die Ermittlerin schließt die Akte: Die Entführer wollten Kaffee retten und hielten ausgerechnet denjenigen fest, der eine bessere Kaffeeversorgung plante.</p></div>Wie lautet der Name des Vorhabens des Chefs? Gib beide Wörter ein.",
-      "answer": "projekt neustart",
-      "letter": "Y",
-      "hint": "Der Projektname steht im zweiten Absatz in Anführungszeichen.",
-      "difficulty": "Mittel",
-      "type": "Abschlussdeduktion",
-      "reveal": "Der Chef bestätigt, dass die fünf ihn im Sportraum festgehalten haben, weil sie das Kaffeememo falsch verstanden hatten. Die anderen gefälschten E-Mails waren unabhängige Gelegenheitsaktionen verschiedener Kolleginnen und Kollegen. Der Fall ist gelöst: Kaffee bleibt – und das Projekt Neustart kann endlich vorgestellt werden."
-    }
+  {
+    "day": 20,
+    "title": "Violence as a Service",
+    "story": "Alex bleibt im Fokus der Ermittlungen. Ein anonymer Zeuge meldet sich und behauptet, Alex, Franzi und die Praktikantin Jule würden sich ausgesprochen gut mit „Violence as a Service“ auskennen. Die Ermittlungsleitung fragt sich, ob Alex tatsächlich jemanden beauftragt haben könnte, den Chef aus dem Weg zu räumen. Doch die Aussage wirft noch eine ganz andere Frage auf: Ist es nicht merkwürdig, dass noch nie ein Chef oder eine Chefin verschwunden ist, bevor die Praktikantinnen Jule und Linda angefangen haben? Zufall? Oder hat sich mit den Neuzugängen etwas Grundlegendes im Büro verändert?",
+    "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Der anonyme Hinweis wurde von der Ermittlungsleitung protokolliert:</p><p><em>„Alex, Franzi und Jule wissen genau, wie man Violence as a Service organisiert. Wenn jemand den Chef verschwinden lassen kann, dann diese drei.“</em></p><p>In der Aussage werden außerdem zwei Praktikantinnen erwähnt, die erst seit Kurzem im Team sind: Jule und Linda.</p><p>Die Ermittlungsleitung möchte zunächst festhalten, wie viele Personen der anonyme Zeuge konkret mit möglichen Gewaltdienstleistungen in Verbindung bringt.</p></div>Wie viele Personen werden im anonymen Hinweis namentlich genannt? Antworte mit einer Zahl.",
+    "answer": "3",
+    "letter": "N",
+    "hint": "Zähle nur die Personen, die im Zitat ausdrücklich genannt werden.",
+    "difficulty": "Leicht",
+    "type": "Aussagenanalyse",
+    "reveal": "Der Zeuge nennt drei Personen: Alex, Franzi und Jule. Ob Alex tatsächlich jemanden beauftragt hat, den Chef aus dem Weg zu räumen, bleibt völlig offen. Auch die zeitliche Auffälligkeit rund um den Beginn der Praktika ist noch kein Beweis. Trotzdem kommt die Ermittlungsleitung nicht umhin, sich zu fragen, ob die Neuzugänge etwas mit dem Verschwinden zu tun haben."
+  },
+  {
+    "day": 21,
+    "title": "Forschung am offenen Controller",
+    "story": "Kathi nutzt ihre neue Position als kommissarische Chefin während Jonas' Abwesenheit offenbar direkt für eigene 'Forschungszwecke'. Sie startet eine teilnehmende Beobachtung zu einer hochaktuellen wissenschaftlichen Frage: Können Videospiele zu Gewalt führen? Dafür hat sie im Besprechungsraum kurzerhand GTA und Mario Kart aufgebaut. Die Mitarbeitenden und Kathi sollen spielen, während die Praktikaninnen das Verhalten beobachten und dokumentieren. Die Ermittlungsleitung fragt sich, ob das wirklich Forschung ist – oder ob Kathi einfach nur eine gute Ausrede gesucht hat, um Videospiele zu spielen.",
+    "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Aus Jules Forschungsprotokoll:</p><table><tr><th>Spiel</th><th>Beobachtungsdauer</th><th>Aggressive Reaktionen</th></tr><tr><td>GTA – Runde 1</td><td>40 Minuten</td><td>8</td></tr><tr><td>GTA – Runde 2</td><td>20 Minuten</td><td>5</td></tr><tr><td>Mario Kart – Runde 1</td><td>30 Minuten</td><td>4</td></tr><tr><td>Mario Kart – Runde 2</td><td>30 Minuten</td><td>7</td></tr></table><p>Kathi möchte die Spiele fair vergleichen. Deshalb berechnet sie die Anzahl aggressiver Reaktionen pro 30 Minuten Spielzeit. Anschließend möchte sie wissen, um wie viele Reaktionen sich die beiden Spiele unterscheiden.</p><p>Hinweis: Beide Spiele wurden insgesamt jeweils 60 Minuten beobachtet.</p></div>Wie groß ist der Unterschied zwischen den beiden Ergebnissen pro 30 Minuten? Antworte mit einer Zahl.",
+  "answer": "1",
+    "letter": "O",
+    "hint": "Addiere die vier Zahlen aus Jules Beobachtungsprotokoll.",
+    "difficulty": "Leicht",
+    "type": "Tabellenanalyse",
+    "reveal": "Jule und Linda haben dokumentiert, dass GTA zu mehr agressiven Reaktionen führt, als Mario Kart. Ob das nun für oder gegen Kathis Forschungshypothese spricht, bleibt fraglich. Besonders der Kommentar „BLAUER PANZER IST KEIN FAIRER UMGANG!“ wurde von Jule mehrfach als besonders auffällig markiert. Die Ermittlungsleitung nimmt zur Kenntnis, dass Kathi ihre neue Führungsposition offenbar sehr eigenwillig interpretiert."
+  },
+  {
+    "day": 22,
+    "title": "Veras Wachtel Wunder",
+    "story": "Die Ermittlungen nehmen eine überraschend gefiederte Wendung. Vera hält plötzlich Wachteln in ihrem, Basti und Theresas Büro. Auf Nachfrage erklärt sie, dass sie dringend eine größere Menge Wachteleier benötige. Warum man dafür gleich lebende Tiere im Büro unterbringen muss, bleibt unklar. Vera nennt das Ganze liebevoll „Veras Wachtel Wunder“ und scheint keinerlei Verständnis für die skeptischen Nachfragen der Ermittlungsleitung zu haben. Die Ermittlungsleitung beschließt, zunächst die Zahlen zu prüfen.",
+     "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Auf Veras Schreibtisch liegt ein Zettel mit der Aufschrift „Veras Wachtel Wunder – Produktionsübersicht“.</p><ul><li>Vera hält 5 Wachteln.</li><li>Jede Wachtel legt durchschnittlich 4 Eier innerhalb von 5 Tagen.</li><li>Für das geplante Vorhaben werden insgesamt 28 Wachteleier benötigt.</li><li>Im Kühlschrank liegen bereits 8 Wachteleier.</li></ul><p>Vera geht davon aus, dass alle Wachteln gleichmäßig Eier legen und die Produktion konstant bleibt. Verluste oder kaputte Eier berücksichtigt sie nicht.</p></div>Wie viele weitere Tage muss Vera die Wachteln halten, bis genügend Eier für ihr Vorhaben vorhanden sind? Antworte mit einer Zahl.",
+  "answer": "5",
+    "letter": "K",
+    "hint": "Multipliziere die Anzahl der Wachteln mit der täglichen Eiermenge und den fünf Tagen.",
+    "difficulty": "Leicht",
+    "type": "Multiplikation",
+    "reveal": "Fünf Wachteln legen zusammen 20 Eier innerhalb von fünf Tagen, also vier Eier pro Tag. Vera benötigt noch 20 Eier, denn acht liegen bereits im Kühlschrank. Bei vier Eiern täglich dauert es weitere fünf Tage. Die Rechnung ist eindeutig. Der eigentliche Grund für Veras plötzliches Interesse an Wachteleiern bleibt allerdings rätselhaft."
+},
+  {
+    "day": 23,
+    "title": "Die braunhaarige Person",
+    "story": "Ein neuer Zeuge berichtet von einer auffälligen Beobachtung im Gebäude. Eine braunhaarige Frau mit Brille sei ihm in den vergangenen Tagen immer wieder begegnet. Sie habe auffällig oft Essen durch das Gebäude in Richtung Keller getragen – darunter besonders häufig Teller mit Wachtelspiegeleiern. Der Zeuge ist sich sicher, dass es sich immer um dieselbe Person gehandelt haben muss. Die Ermittlungsleitung ist weniger überzeugt. In der Personalübersicht finden sich gleich mehrere Personen, auf die die Beschreibung passen könnten.",
+    "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Der Zeuge kann sich nur an die Beschreibung „braune Haare, Brille, trägt Essen Richtung Keller“ erinnern. Eine eindeutige Identifizierung ist damit noch nicht möglich.</p><p>Die Ermittlungsleitung möchte die fünf möglichen Personen aus der KKF zunächst anhand ihrer Anfangsbuchstaben in eine feste Reihenfolge bringen.</p></div>Schreibe die Anfangsbuchstaben der fünf Namen, in Kleinbuchstaben, alphabetisch geordnet auf. Trenne sie durch Kommas.",
+    "answer": "f,i,m,s,t",
+    "letter": "A",
+    "hint": "Nimm von jedem Namen den ersten Buchstaben und sortiere die Buchstaben alphabetisch.",
+    "difficulty": "Mittel",
+    "type": "Alphabetische Sortierung",
+    "reveal": "Die alphabetisch sortierten Anfangsbuchstaben lauten F, I, M, S und T. Damit bleiben weiterhin fünf mögliche Personen übrig. Die Ermittlungsleitung kann die verdächtigen Essenslieferungen noch niemandem eindeutig zuordnen. Allerdings scheint die Spur der Wachteleier immer deutlicher in Richtung Keller zu führen."
+  },
+  {
+    "day": 24,
+    "title": "Geschlossen wegen Umbau",
+    "story": "Die Ermittlungsleitung beschließt, der Sache selbst nachzugehen. Erneut wird die braunhaarige Person mit Brille beobachtet – diesmal trägt sie einen Teller mit Essen durch das Gebäude. Die Ermittlungsleitung folgt ihr mit etwas Abstand. Es ist Saskia. Sie geht geradewegs in Richtung Keller und bleibt schließlich vor der Tür des Sportraums stehen. An der Tür hängt noch immer das Schild „Geschlossen wegen Umbau“. Saskia verschwindet dahinter. Kurz darauf sind aus dem Raum Geräusche zu hören, die verdächtig nach Training klingen. Die Ermittlungsleitung hält inne. ",
+    "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Die Ermittlungsleitung fasst die letzten Beobachtungen zusammen:</p><ul><li>Saskia trägt regelmäßig Essen in Richtung Keller.</li><li>Besonders häufig befinden sich Wachtelspiegeleier auf den Tellern #Protein.</li><li>Die Essenslieferungen führen zum geschlossenen Sportraum.</li><li>Hinter der Tür sind Geräusche zu hören, die nach körperlichem Training klingen.</li><li>Das Schild „Geschlossen wegen Umbau“ hängt dort, obwohl keine Bauarbeiten stattfinden.</li></ul><p>Die bisherigen Ermittlungen haben außerdem eine Gruppe besonders häufig erwähnt: die regelmäßige Kaffeerunde. Die Mitglieder hatten offenbar einen gemeinsamen Plan und konnten die Abwesenheit des Chefs organisieren.</p></div>Welche Gruppe steckt hinter der Entführung des Chefs? Antworte mit dem Namen der Gruppe, kleingeschrieben",
+    "answer": "kaffeerunde",
+    "letter": "Y",
+    "hint": "Gesucht ist nicht eine einzelne Person, sondern die Gruppe, die sich regelmäßig zum Kaffee trifft.",
+    "difficulty": "Mittel",
+    "type": "Fall-Synthese",
+    "reveal": "Plötzlich ergibt alles Sinn. Trage zur Auflösung des Falls das Lösungswort unten ein!"
+  }
   ]
 };
