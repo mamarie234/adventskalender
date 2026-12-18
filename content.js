@@ -274,13 +274,13 @@ window.CASE_DATA = {
     "day": 23,
     "title": "Die braunhaarige Person",
     "story": "Ein neuer Zeuge berichtet von einer auffälligen Beobachtung im Gebäude. Eine braunhaarige Frau mit Brille sei ihm in den vergangenen Tagen immer wieder begegnet. Sie habe auffällig oft Essen durch das Gebäude in Richtung Keller getragen – darunter besonders häufig Teller mit Wachtelspiegeleiern. Der Zeuge ist sich sicher, dass es sich immer um dieselbe Person gehandelt haben muss. Die Ermittlungsleitung ist weniger überzeugt. In der Personalübersicht finden sich gleich mehrere Personen, auf die die Beschreibung passen könnten.",
-    "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Der Zeuge kann sich nur an die Beschreibung „braune Haare, Brille, trägt Essen Richtung Keller“ erinnern. Eine eindeutige Identifizierung ist damit noch nicht möglich.</p><p>Die Ermittlungsleitung möchte die fünf möglichen Personen aus der KKF zunächst anhand ihrer Anfangsbuchstaben in eine feste Reihenfolge bringen.</p></div>Schreibe die Anfangsbuchstaben der fünf Namen, in Kleinbuchstaben, alphabetisch geordnet auf. Trenne sie durch Kommas.",
-    "answer": "f,i,m,s,t",
+    "puzzle": "<div class=\"evidence-box\"><p><strong>Beweismittel und Rätselunterlagen</strong></p><p>Der Zeuge kann sich nur an die Beschreibung „braune Haare, Brille, trägt Essen Richtung Keller“ erinnern. Eine eindeutige Identifizierung ist damit noch nicht möglich.</p><p>Die Ermittlungsleitung möchte die fünf möglichen Personen aus der KKF zunächst anhand ihrer Anfangsbuchstaben in eine feste Reihenfolge bringen. Neue medizinische Gegebenheiten sind zu bedenken.</p></div>Schreibe die Anfangsbuchstaben der fünf Namen, in Kleinbuchstaben, alphabetisch geordnet auf. Trenne sie durch Kommas.",
+    "answer": "h,i,m,s,t",
     "letter": "A",
     "hint": "Nimm von jedem Namen den ersten Buchstaben und sortiere die Buchstaben alphabetisch.",
     "difficulty": "Mittel",
     "type": "Alphabetische Sortierung",
-    "reveal": "Die alphabetisch sortierten Anfangsbuchstaben lauten F, I, M, S und T. Damit bleiben weiterhin fünf mögliche Personen übrig. Die Ermittlungsleitung kann die verdächtigen Essenslieferungen noch niemandem eindeutig zuordnen. Allerdings scheint die Spur der Wachteleier immer deutlicher in Richtung Keller zu führen."
+    "reveal": "Die alphabetisch sortierten Anfangsbuchstaben lauten H, I, M, S und T. Damit bleiben weiterhin fünf mögliche Personen übrig. Die Ermittlungsleitung kann die verdächtigen Essenslieferungen noch niemandem eindeutig zuordnen. Allerdings scheint die Spur der Wachteleier immer deutlicher in Richtung Keller zu führen."
   },
   {
     "day": 24,
